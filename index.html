@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>H-goli | حسین گلکاران</title>
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#videos"><img src="logo.png" alt=""><span><b dir="ltr">H-goli</b><small>حسین گلکاران</small></span></a>
+  <input id="search" type="search" aria-label="جستجو">
+  <nav><a href="#videos" data-tab="videos">ویدیوها</a><a href="#prompts" data-tab="prompts">پرامپت‌ها</a></nav>
+</header>
+<img class="banner" src="banner.jpg" alt="H-goli — حسین گلکاران">
+<main>
+  <div class="bar"><div id="cats"></div><button id="add" class="primary" hidden></button></div>
+  <p id="msg" role="status"></p>
+  <div id="list"></div>
+</main>
+<footer><span>© 2026 H-goli</span><button id="auth" class="link">ورود مدیر</button></footer>
+<dialog id="dlg"><button class="close" aria-label="بستن">✕</button><div id="body"></div></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body></html>
