@@ -1,3 +1,2 @@
-// از پنل Supabase بخش Project Settings → API Keys کپی کنید
-const SUPABASE_URL = "";
-const SUPABASE_KEY = ""; // فقط کلید publishable یا anon — هرگز secret/service_role
+const SUPABASE_URL = "https://sieebsralcxucnjysedx.supabase.co";
+const SUPABASE_KEY =eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNpZWVic3JhbGN4dWNuanlzZWR4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc0MzMzNDcsImV4cCI6MjExMzAwOTM0N30.jQWoH5cWS-l1Hh95GWmhRYe6EX8iPrXc9AaPXCx_1Cs;
